@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CETPRO La Arena</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<div id="modal" class="modal">
+
+    <span class="cerrar" onclick="cerrarImagen()">&times;</span>
+
+    <img id="imagen-grande">
+
+</div>
+
+<body>
+
+    <header id="inicio">
+
+        <div class="menu ">
+
+            <a href="#" class="logo">
+
+                <img src="IMG/Logo.jpeg" width="120" alt="Logo CETPRO La Arena">
+
+            </a>
+
+            <nav class="navbar">
+
+                <ul>
+
+                    <li><a href="#inicio">Inicio</a></li>
+
+                    <li><a href="#programas">Programas de Estudio</a></li>
+
+                    <li><a href="#contacto">Contacto</a></li>
+
+                    <li><a href="#galeria">Galería</a></li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+        <div class="header-content">
+
+            <div class="header-txt">
+
+                <h1><span>CETPRO - La Arena</span></h1>
+
+                <h4>Centro de Educación Técnico Productiva</h4>
+
+                <h3>Ven, Aprende y Emprende</h3>
+
+                <p>
+
+                    El CETPRO La Arena brinda formación técnica de calidad en diversas especialidades, preparando a los
+                    estudiantes para incorporarse al mundo laboral y desarrollar sus propios emprendimientos.
+
+                </p>
+
+                <button class="btn-1" onclick="abrirFormulario()">
+
+                    Información
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <hr>
+
+    <section class="nosotros">
+
+        <div class="nosotros-contenedor">
+
+            <div class="nosotros-imagen">
+
+                <img src="IMG/Profesores.jpg" alt="CETPRO La Arena">
+
+            </div>
+
+            <div class="nosotros-texto">
+
+                <h2>¿Quiénes Somos?</h2>
+
+                <p>
+
+                    El CETPRO La Arena es una institución dedicada a la formación técnica productiva, brindando
+                    oportunidades de aprendizaje y emprendimiento a jóvenes y adultos para fortalecer sus capacidades
+                    laborales y contribuir al desarrollo de la comunidad.
+
+                </p>
+
+                <a href="Historia/RESEÑA HISTÓRICA DEL CETPRO.pdf" target="_blank" class="btn-pdf">
+
+                    📄 Conoce la Historia del CETPRO
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="mision-vision">
+
+        <div class="imagen-lateral">
+
+            <img src="IMG/mision.jpg" alt="Imagen institucional">
+
+        </div>
+
+        <div class="tarjeta-mv">
+
+            <h1>🎯 Misión</h1>
+
+            <p>
+
+                Formar Técnicos Competitivos mediante una currícula diversificada, flexible y abierta que promueva el
+                desarrollo de capacidades individuales del participante, haciéndolo competitivo y emprendedor en el
+                mercado laboral, aportando al desarrollo local, regional y nacional.
+
+            </p>
+
+        </div>
+
+        <div class="tarjeta-mv">
+
+            <h1>👁️ Visión</h1>
+
+            <p>
+                El año 2026 El CETPRO “LA ARENA” es líder en formación técnica acorde con la ciencia y la tecnología,
+                incorporando a nuestros egresados en el mundo laboral de manera dependiente y/o independiente.
+            </p>
+
+        </div>
+
+        <div class="imagen-lateral">
+
+            <img src="IMG/vision.jpg" alt="Imagen institucional">
+
+        </div>
+
+    </section>
+
+
+
+
+    <section class="valores">
+
+        <h1>Nuestros Valores</h1>
+
+        <div class="valores-contenedor">
+
+            <div class="valor">
+
+                🤝
+
+                <h3>Honestidad</h3>
+                <p>Cualidad humana que los docentes y participantes la practicarán en su comportamiento veraz y sincero.
+                </p>
+
+            </div>
+
+            <div class="valor">
+
+                ⭐
+
+                <h3>Responsabilidad</h3>
+                <p>Valor que está en la conciencia de la persona, que le permite reflexionar, administrar, orientar y
+                    valorar las consecuencias de sus actos en las tareas trabajadas.</p>
+
+            </div>
+
+            <div class="valor">
+
+                💡
+
+                <h3>Equidad e Inclusión</h3>
+                <p>Manifestado en reconocer el bien común, el sentido de una vida exitosa y el respeto para todos y
+                    todas.</p>
+
+            </div>
+
+            <div class="valor">
+
+                ❤️
+
+                <h3>Perseveracncia </h3>
+                <p>Actitud de firmeza y constancia para lograr objetivos propuestos y planteo de soluciones.</p>
+
+            </div>
+
+            <div class="valor">
+
+                🌱
+
+                <h3>Solidaridad</h3>
+                <P>valor humano y social que consiste en la colaboración mutua, el apoyo y la empatía hacia quienes se
+                    encuentran en situación de necesidad.</P>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+    <main class="products container" id="programas">
+
+        <h2>Programas de Estudio</h2>
+
+        <div class="slider-container">
+
+            <button class="prev">&#10094;</button>
+
+            <div class="slider">
+
+                <div class="slides">
+
+                    <div class="box">
+
+                        <img src="IMG/cocina.jpeg" alt="Cocina">
+
+                        <div class="carreras-txt">
+
+                            <h3>Servicios Básicos Gastronómicos</h3>
+
+                            <button class="btn-info" onclick="mostrarInfo('info1')">Más Información</button>
+
+                            <p id="info1" class="descripcion">
+
+                                Aprende técnicas culinarias, preparación de alimentos, gastronomía nacional e
+                                internacional y gestión de cocina.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="box">
+
+                        <img src="IMG/plataformas-2.jpeg" alt="Tecnología">
+
+                        <div class="carreras-txt">
+
+                            <h3>Plataformas y Servicios de Tecnología de la Información</h3>
+
+                            <button class="btn-info" onclick="mostrarInfo('info2')">Más Información</button>
+
+                            <p id="info2" class="descripcion">
+
+                                Aprende soporte técnico, redes, programación y mantenimiento de equipos.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="box">
+
+                        <img src="IMG/peluquería.jpeg" alt="Peluquería">
+
+                        <div class="carreras-txt">
+
+                            <h3>Peluquería y Barbería</h3>
+
+                            <button class="btn-info" onclick="mostrarInfo('info3')">Más Información</button>
+
+                            <p id="info3" class="descripcion">
+
+                                Aprende cortes modernos, barbería y tratamientos capilares.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="box">
+
+                        <img src="IMG/confecion.jpg" alt="Confección">
+
+                        <div class="carreras-txt">
+
+                            <h3>Fabricación de Prendas de Vestir</h3>
+
+                            <button class="btn-info" onclick="mostrarInfo('info4')">Más Información</button>
+
+                            <p id="info4" class="descripcion">
+
+                                Aprende confección, patronaje y costura industrial.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="box">
+
+                        <img src="IMG/repostería-2.jpeg" alt="Pastelería">
+
+                        <div class="carreras-txt">
+
+                            <h3>Pastelería y Panadería</h3>
+
+                            <button class="btn-info" onclick="mostrarInfo('info5')">Más Información</button>
+
+                            <p id="info5" class="descripcion">
+
+                                Aprende elaboración de panes, tortas y postres.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button class="next">&#10095;</button>
+
+        </div>
+
+    </main>
+
+
+
+    <section class="beneficios">
+
+        <h2>¿Por qué estudiar con nosotros?</h2>
+
+        <div class="beneficios-contenedor">
+
+            <div class="beneficio">
+
+                <h3 onclick="mostrarDocentes()">🎓 Docentes Capacitados</h3>
+
+                <div id="galeria-docentes" class="galeria-docentes">
+
+                    <img src="IMG/profesore bien.jpg" alt="Docente 1" onclick="ampliarImagen(this)">
+
+
+                </div>
+
+            </div>
+
+            <div class="beneficio">
+
+                <h3 onclick="mostrarpracticas()">💼 Formación para el Trabajo</h3>
+
+
+
+                <div id="galeria-practicas" class="galeria-practicas">
+
+                    <img src="IMG/plataformas-3.jpeg" alt="" onclick="ampliarImagen(this)">
+
+                </div>
+
+            </div>
+
+            <div class="beneficio">
+
+
+                <h3 onclick="mostraremprendimiento()">🚀Impulso al Emprendimiento</h3>
+
+
+
+                <div id="galeria-emprendimiento" class="galeria-emprendimiento">
+
+                    <img src="IMG/emprendimiento.jpg" alt="" onclick="ampliarImagen(this)">
+                </div>
+
+            </div>
+
+            <div class="beneficio">
+
+                <h3 onclick="mostrarcertificacion()">🏆 Certificación</h3>
+
+
+
+                <div id="galeria-certificacion" class="galeria-certificacion">
+
+                    <img src="IMG/evidencia-2.jpeg" alt="" onclick="ampliarImagen(this)">
+
+                </div>
+
+
+
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="galeria" id="galeria">
+    <h2>📸 Galería Institucional</h2>
+    <p>Nuestras actividades, talleres y logros.</p>
+
+    <div class="contenedor-galeria">
+
+        <img src="IMG/actividades 4.jpg" alt="Actividad 1">
+        <img src="IMG/actividades 5.jpg" alt="Actividad 2">
+        <img src="IMG/actividaes 1.jpg" alt="Actividad 3">
+        <img src="IMG/actividades 2.jpg" alt="Actividad 4">
+        <img src="IMG/actividades 6.jpg" alt="Actividad 5">
+        <img src="IMG/actividades 3.jpg" alt="Actividad 6">
+
+    </div>
+</section>
+
+
+
+
+    <section class="ubicacion" id="ubicacion">
+        <h2>📍 Nuestra Ubicación</h2>
+
+        <p>
+            Centro de Educación Técnico Productiva La Arena
+        </p>
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15889.798033723244!2d-80.71690695257479!3d-5.348152749681336!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x904a23b14636e2cb%3A0xcb3ab6b5453d08b2!2sCentro%20de%20Educaci%C3%B3n%20T%C3%A9cnico%20Productiva%20La%20Arena!5e0!3m2!1ses!2spe!4v1782400415779!5m2!1ses!2spe"
+            allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">
+        </iframe>
+    </section>
+
+   
+
+
+    <footer id="contacto">
+
+        <div class="footer-container">
+
+            <div class="footer-info">
+
+                <h3>CETPRO La Arena</h3>
+
+                <p>Centro de Educación Técnico Productiva</p>
+
+                <p>Ven, Aprende y Emprende.</p>
+
+            </div>
+
+            <div class="footer-contacto">
+
+                <h4>Contáctanos</h4>
+
+                <p>📍 La Arena - Piura</p>
+
+                <p>
+
+                    🟢
+
+                    <a href="https://wa.me/51931826454" target="_blank">
+
+                        931 826 454
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    📘
+
+                    <a href="https://www.facebook.com/cetprolaarenapiurap/?locale=es_LA">
+
+                        Facebook Oficial
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    ✉️
+
+                    <a href="mailto:cetprolarena@gmail.com">
+
+                        cetprolarena@gmail.com
+
+                    </a>
+
+                </p>
+
+            </div>
+
+            <div class="footer-horario">
+
+                <h4>Horario</h4>
+
+                <p>Lunes a Viernes</p>
+
+                <p>8:00 am - 5:00 pm</p>
+
+            </div>
+
+        </div>
+
+        <div class="copy">
+
+            <p>© 2026 CETPRO La Arena | Todos los derechos reservados</p>
+
+        </div>
+
+    </footer>
+
+    <a href="#inicio" class="subir">
+
+        ⬆
+
+    </a>
+
+    <div id="modalFormulario" class="modal-formulario">
+
+        <div class="contenido-formulario">
+
+            <span class="cerrar" onclick="cerrarFormulario()">
+
+                &times;
+
+            </span>
+
+            <h2>Solicita Información</h2>
+
+            <form>
+
+                <input type="text" placeholder="Nombre completo">
+
+                <input type="email" placeholder="Correo electrónico">
+
+                <input type="tel" placeholder="Teléfono">
+
+                <select>
+
+                    <option>Seleccione un programa</option>
+
+                    <option>Servicios Básicos Gastronómicos</option>
+
+                    <option>Plataformas y Servicios TI</option>
+
+                    <option>Peluquería y Barbería</option>
+
+                    <option>Pastelería y Panadería</option>
+
+                    <option>Fabricación de Prendas de Vestir</option>
+
+                </select>
+
+                <textarea placeholder="Escriba su consulta"></textarea>
+
+                <button type="submit" class="btn-enviar">
+
+                    Enviar
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
